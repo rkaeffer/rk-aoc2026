@@ -1,0 +1,15 @@
+# Compiled class file
+*.class
+
+# Log file
+*.log
+
+# Build files
+.gradle
+build
+
+# IDE files
+.idea
+.vscode
+
+java/bin
