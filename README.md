@@ -1,14 +1,14 @@
-# Advent of Code 2026
+# 🎅 Advent of Code 2026 🤶
 
-Solutions for [Advent of Code 2026](https://adventofcode.com/2026), implemented in Java.
+This repository contains my solutions in java to the problems of [Advent of Code 2026](https://adventofcode.com/2026).
 
-Run the unit tests from the `java` directory:
+Hope we can save 🧝‍♀️ elves 🧝‍♂️ christmas by helping them this year!
 
-```shell
-./gradlew test
-```
+# 🎄 Quick links 🎄
 
-On Windows, use `gradlew.bat test`.
-
-Puzzle inputs and tests belong under `java/src/test/resources/dayN` and
-`java/src/test/java/fr/rk/aoc/challenge`, respectively.
+|                                                              S                                                              |                                                              M                                                              |                                                               T                                                                |                                                               W                                                                |                                                              T                                                              |                                                               F                                                                |                                                               S                                                                |
+|:---------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------------------------------------:|
+| 1<br/>[📜Statement](https://adventofcode.com/2026/day/1)<br/>[🚀Solution](java/src/main/java/fr/rk/aoc/challenge/Day1.java) |2|  3|  4| 5|  6 |  7|
+| 8|9| 10| 11|                                                             12                                                              | 13| 14|
+|                                                             15                                                              |                                                             16                                                              |                                                               17                                                               |                                                               18                                                               |                                                             19                                                              |                                                               20                                                               |                                                               21                                                               |
+|                                                             22                                                              |                                                             23                                                              |                                                               24                                                               |                                                               25                                                               |                                                                                                                             |                                                                                                                                |                                                                                                                                |
