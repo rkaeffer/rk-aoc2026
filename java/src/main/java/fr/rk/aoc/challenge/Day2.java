@@ -7,7 +7,7 @@ import java.util.Map;
 import java.util.stream.Collectors;
 
 public class Day2 {
-    private static Map<Character, Integer> instructions = new HashMap<>(
+    private static final Map<Character, Integer> instructions = new HashMap<>(
             Map.of('r', 1,
                     'o',2,
                     'y',3,
